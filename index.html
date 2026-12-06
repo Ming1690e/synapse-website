@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Synapse – a 3D puzzle adventure</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Alegreya:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/src/styles.css">
+</head>
+<body>
+<nav aria-label="Main">
+  <div class="in">
+    <a class="brand" href="#top"><img src="assets/brand-icon.webp" alt="" width="96" height="63">Synapse</a>
+    <ul>
+      <li><a href="#preview">Preview</a></li>
+      <li><a href="#mechanic">Mechanic</a></li>
+      <li><a href="#levels">Levels</a></li>
+      <li><a href="#leaderboard">Leaderboard</a></li>
+      <li><a href="#feedback">Feedback</a></li>
+      <li><a href="#team">Team</a></li>
+    </ul>
+  </div>
+  <div id="bar"></div>
+</nav>
+<div id="torch"></div>
+
+<header class="hero" id="top">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="gFo" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffb347"/><stop offset=".55" stop-color="#f06a1e"/><stop offset="1" stop-color="#c8321a"/></linearGradient>
+      <linearGradient id="gFm" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffe9a0"/><stop offset="1" stop-color="#ffa63a"/></linearGradient>
+      <linearGradient id="gWd" x1="0" x2="1"><stop offset="0" stop-color="#3a2417"/><stop offset=".5" stop-color="#6b4527"/><stop offset="1" stop-color="#2e1c11"/></linearGradient>
+      <linearGradient id="gFe" x1="0" x2="1"><stop offset="0" stop-color="#2c2622"/><stop offset=".45" stop-color="#8a7d6e"/><stop offset="1" stop-color="#262120"/></linearGradient>
+      <filter id="fBl" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation=".7"/></filter>
+    </defs>
+  </svg>
+  <div class="sconce l" aria-hidden="true">
+    <div class="halo"></div>
+    <svg viewBox="0 0 80 180"><path d="M26 138C10 138 8 116 22 110M54 138C70 138 72 116 58 110" fill="none" stroke="url(#gFe)" stroke-width="4" stroke-linecap="round"/><rect x="27" y="112" width="26" height="54" rx="7" fill="url(#gFe)"/><circle cx="33" cy="122" r="2" fill="#c9b99f"/><circle cx="47" cy="122" r="2" fill="#c9b99f"/><circle cx="33" cy="156" r="2" fill="#c9b99f"/><circle cx="47" cy="156" r="2" fill="#c9b99f"/><path d="M32 78h16l2 90H30z" fill="url(#gWd)"/><path d="M31 88h18M31 96h18M31 104h18" stroke="#1d130c" stroke-width="2.4" opacity=".8"/><rect x="23" y="130" width="34" height="6" rx="3" fill="url(#gFe)"/><rect x="23" y="148" width="34" height="6" rx="3" fill="url(#gFe)"/><path d="M17 52h46l-8 30q-15 9-30 0z" fill="url(#gFe)"/><path d="M22 66q18 6 36 0M26 76q14 5 28 0" fill="none" stroke="#14100e" stroke-width="2" opacity=".7"/><ellipse cx="40" cy="52" rx="23" ry="5.5" fill="#2a2018"/><ellipse cx="40" cy="52" rx="19" ry="3.6" fill="#ffb347"/><g class="f1" filter="url(#fBl)"><path d="M40 4C45 17 59 25 57 42c-1 8-8 12-17 12s-16-4-17-12C21 27 35 20 40 4z" fill="url(#gFo)"/></g><g class="f4"><path d="M24 44c-6-9-1-18 3-26 1 9 7 14 6 24z" fill="url(#gFo)" opacity=".9"/><path d="M56 44c6-9 1-18-3-26-1 9-7 14-6 24z" fill="url(#gFo)" opacity=".9"/></g><g class="f2"><path d="M40 16c4 10 12 15 11 27-1 6-5 10-11 10s-10-4-11-10c-1-12 7-17 11-27z" fill="url(#gFm)"/></g><g class="f3"><path d="M40 30c3 6 6 10 5 17-1 4-3 6-5 6s-4-2-5-6c-1-7 2-11 5-17z" fill="#fff6d8"/></g></svg>
+  </div>
+  <div class="sconce r" aria-hidden="true">
+    <div class="halo"></div>
+    <svg viewBox="0 0 80 180"><path d="M26 138C10 138 8 116 22 110M54 138C70 138 72 116 58 110" fill="none" stroke="url(#gFe)" stroke-width="4" stroke-linecap="round"/><rect x="27" y="112" width="26" height="54" rx="7" fill="url(#gFe)"/><circle cx="33" cy="122" r="2" fill="#c9b99f"/><circle cx="47" cy="122" r="2" fill="#c9b99f"/><circle cx="33" cy="156" r="2" fill="#c9b99f"/><circle cx="47" cy="156" r="2" fill="#c9b99f"/><path d="M32 78h16l2 90H30z" fill="url(#gWd)"/><path d="M31 88h18M31 96h18M31 104h18" stroke="#1d130c" stroke-width="2.4" opacity=".8"/><rect x="23" y="130" width="34" height="6" rx="3" fill="url(#gFe)"/><rect x="23" y="148" width="34" height="6" rx="3" fill="url(#gFe)"/><path d="M17 52h46l-8 30q-15 9-30 0z" fill="url(#gFe)"/><path d="M22 66q18 6 36 0M26 76q14 5 28 0" fill="none" stroke="#14100e" stroke-width="2" opacity=".7"/><ellipse cx="40" cy="52" rx="23" ry="5.5" fill="#2a2018"/><ellipse cx="40" cy="52" rx="19" ry="3.6" fill="#ffb347"/><g class="f1" filter="url(#fBl)"><path d="M40 4C45 17 59 25 57 42c-1 8-8 12-17 12s-16-4-17-12C21 27 35 20 40 4z" fill="url(#gFo)"/></g><g class="f4"><path d="M24 44c-6-9-1-18 3-26 1 9 7 14 6 24z" fill="url(#gFo)" opacity=".9"/><path d="M56 44c6-9 1-18-3-26-1 9-7 14-6 24z" fill="url(#gFo)" opacity=".9"/></g><g class="f2"><path d="M40 16c4 10 12 15 11 27-1 6-5 10-11 10s-10-4-11-10c-1-12 7-17 11-27z" fill="url(#gFm)"/></g><g class="f3"><path d="M40 30c3 6 6 10 5 17-1 4-3 6-5 6s-4-2-5-6c-1-7 2-11 5-17z" fill="#fff6d8"/></g></svg>
+  </div>
+  <h1><img class="logo" src="assets/logo.webp" alt="Synapse" width="1500" height="500"></h1>
+  <p class="tagline">A 3D puzzle adventure in a medieval dungeon.</p>
+  <p class="sub">Shrink, climb, and think your way out.</p>
+  <div class="ctas">
+    <a class="btn solid" href="#preview">Watch the preview</a>
+    <a class="btn ghost" href="#levels">Explore the levels</a>
+    <a class="btn ghost" href="#feedback">Leave playtest feedback</a>
+  </div>
+  <a class="down" id="down" href="#preview" aria-label="Scroll down to the preview">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+  </a>
+</header>
+
+<main>
+  <section id="preview">
+    <div class="wrap">
+      <div class="head rv">
+        <span class="kicker">30-second preview</span>
+        <h2>See it in motion</h2>
+        <p>A quick look at Synapse, from the first cell to the court.</p>
+      </div>
+      <div class="frame rv">
+        <video id="vid" src="assets/preview.mp4" controls playsinline preload="metadata"></video>
+      </div>
+    </div>
+  </section>
+
+  <section id="mechanic">
+    <div class="wrap">
+      <div class="demo">
+        <div class="rv">
+          <span class="kicker">Core mechanic</span>
+          <h2>One ability changes every room</h2>
+          <p>Collect the amulet and you can shrink to a fifth of your size. Small, you slip through gaps and jump higher (5 m instead of 2 m), but your view narrows and the ability has a cooldown. Try it.</p>
+          <button class="btn" id="shrink" style="margin-top:26px" aria-pressed="false">Shrink</button>
+        </div>
+        <div class="stage rv" id="stage" role="img" aria-label="A figure shrinks to cross a narrow gap">
+          <div class="wall" style="left:0;width:46%"></div>
+          <div class="gap"></div>
+          <div class="wall" style="right:0;width:46%"></div>
+          <div class="fig"></div>
+          <div class="state" id="state">Normal size</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="levels">
+    <div class="wrap">
+      <div class="head rv">
+        <span class="kicker">The descent</span>
+        <h2>Four stages, one set of tools</h2>
+        <p>A tutorial and three levels, each built around a different way of using what you learn.</p>
+      </div>
+
+      <article class="lvl">
+        <div class="side rv">
+          <span class="kicker">Tutorial</span>
+          <h3>Prisoner Trail</h3>
+          <p>A chained, open-sky walkway that teaches movement and interaction before anything can go wrong.</p>
+          <img class="art" src="assets/tutorial-prisoner-trail.webp" alt="Cloudy purple sky above the chained walkway" width="760" height="380" loading="lazy">
+        </div>
+        <div class="beats">
+          <div class="beat"><h4>Learn the controls</h4><p>Movement, looking and the interact key, with prompts that appear only when something is in reach.</p></div>
+          <div class="beat"><h4>Push and weigh</h4><p>Pushable blocks and weight plates introduce simple physics puzzles.</p></div>
+          <div class="beat"><h4>Follow the trail</h4><p>Curved stairs and a furnace area lead the player toward the prison spire.</p></div>
+        </div>
+      </article>
+
+      <article class="lvl">
+        <div class="side rv">
+          <span class="kicker">Level 1</span>
+          <h3>Prison Spire</h3>
+          <p>A tall tower of cells and stone, where you first find out you can shrink.</p>
+        </div>
+        <div class="beats">
+          <div class="beat"><h4>Wake in the niche</h4><p>You start in a shallow cell with a barred front and an open side. The spire rises more than three metres above the flagstones.</p></div>
+          <div class="beat"><h4>Find the amulet</h4><p>The shrink ability stays locked until you collect the amulet, which gates the rest of the spire.</p></div>
+          <div class="beat"><h4>Search every shelf</h4><p>A violet chest sits behind a basalt cover. Hidden shelves, sconces and a boot pivot reward careful looking.</p></div>
+          <div class="beat"><h4>Take the potion</h4><p>A double jump potion gives limited extra jumps for the tallest climbs.</p></div>
+        </div>
+      </article>
+
+      <article class="lvl">
+        <div class="side rv">
+          <span class="kicker">Level 2</span>
+          <h3>The Cave</h3>
+          <p>Dark tunnels with a hunter that tracks you. Knowing the map matters more than speed.</p>
+          <img class="art" src="assets/level-2-cave.webp" alt="A cave with a glowing waterfall, crystals and a wall torch" width="581" height="391" loading="lazy">
+        </div>
+        <div class="beats">
+          <div class="beat"><h4>Read the cave map</h4><p>Unexplored sectors start blank and fill in as you move. Closing the chart calls the Lantern Soul to light your way.</p></div>
+          <div class="beat"><h4>Outwit the hunter</h4><p>The creature chases you through the tunnels. Stun floors knock it down, so you can lure it onto them.</p></div>
+          <div class="beat"><h4>Use the winged boots</h4><p>The boots give one airborne charge, enough to cross chipped, crown-shaped ledges.</p><img class="art sm" src="assets/level-2-winged-boots.webp" alt="A pair of winged leather boots on a stone floor" width="500" height="252" loading="lazy"></div>
+          <div class="beat"><h4>Keep your distance</h4><p>In small form you can reach places the hunter cannot, if you manage the cooldown.</p></div>
+        </div>
+      </article>
+
+      <article class="lvl">
+        <div class="side rv">
+          <span class="kicker">Level 3</span>
+          <h3>Warmage Court</h3>
+          <p>The final hall. Everything you learned is tested while the court fights back.</p>
+          <img class="art" src="assets/level-3-warmage-court.webp" alt="A hooded mage casting a spell beside a cliff, lit by torches" width="760" height="428" loading="lazy">
+        </div>
+        <div class="beats">
+          <div class="beat"><h4>Cross the court</h4><p>Paved floors connect islands across a pit, with a course running along the far lip.</p></div>
+          <div class="beat"><h4>Dodge the volleys</h4><p>Attacks are telegraphed with warnings before they land, so each dodge is a puzzle of timing and speed.</p></div>
+          <div class="beat"><h4>Free the souls</h4><p>Warmage souls orbit the room. Binding stones and a rune open the way to the refuge.</p></div>
+          <div class="beat"><h4>Turn the crown</h4><p>The Crown of Captivity decides who ends the story as the jailer and who as the prisoner.</p></div>
+        </div>
+      </article>
+
+      <div class="rv" style="margin-top:72px">
+        <h3 class="sub3">Eight achievements</h3>
+        <p>Rewards for players who look closer.</p>
+        <div class="ach">
+          <div class="ac"><img src="assets/ach-tip-the-scales.webp" alt="" width="112" height="112" loading="lazy"><span>Tip the Scales</span></div>
+          <div class="ac"><img src="assets/ach-something-in-the-margins.webp" alt="" width="112" height="112" loading="lazy"><span>Something in the Margins</span></div>
+          <div class="ac"><img src="assets/ach-while-its-still-burning.webp" alt="" width="112" height="112" loading="lazy"><span>While It’s Still Burning</span></div>
+          <div class="ac"><img src="assets/ach-the-whole-picture.webp" alt="" width="112" height="112" loading="lazy"><span>The Whole Picture</span></div>
+          <div class="ac"><img src="assets/ach-return-to-sender.webp" alt="" width="112" height="112" loading="lazy"><span>Return to Sender</span></div>
+          <div class="ac"><img src="assets/ach-the-jailer-jailed.webp" alt="" width="112" height="112" loading="lazy"><span>The Jailer, Jailed</span></div>
+          <div class="ac"><img src="assets/ach-across-the-void.webp" alt="" width="112" height="112" loading="lazy"><span>Across the Void</span></div>
+          <div class="ac"><img src="assets/ach-the-forbidden-collection.webp" alt="" width="112" height="112" loading="lazy"><span>The Forbidden Collection</span></div>
+        </div>
+      </div>
+
+      <div class="rv" style="margin-top:72px">
+        <h3 class="sub3">Three lore books</h3>
+        <p>Look for the books called Names, Gates and Commands.</p>
+        <div class="books">
+          <figure><img src="assets/book-names.webp" alt="Closed book titled Names" width="260" height="260" loading="lazy"><figcaption>Names</figcaption></figure>
+          <figure><img src="assets/book-gates.webp" alt="Closed book titled Gates" width="260" height="260" loading="lazy"><figcaption>Gates</figcaption></figure>
+          <figure><img src="assets/book-commands.webp" alt="Closed book titled Commands" width="260" height="260" loading="lazy"><figcaption>Commands</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="leaderboard">
+    <div class="wrap">
+      <div class="head rv">
+        <span class="kicker">Speedrun archive</span>
+        <h2>Dungeon Leaderboard</h2>
+        <p>Fastest clear times per stage, stored and protected in Supabase Postgres.</p>
+      </div>
+
+      <div class="panel-grid rv">
+        <div class="panel">
+          <div class="tabs" id="level-tabs" role="tablist" aria-label="Filter leaderboard by level"></div>
+          <div id="leaderboard-status" class="status-msg" hidden></div>
+          <div class="board-table-wrap">
+            <table class="board-table">
+              <thead>
+                <tr>
+                  <th>Rank</th>
+                  <th>Adventurer</th>
+                  <th>Time</th>
+                  <th>Deaths</th>
+                  <th>Recorded</th>
+                </tr>
+              </thead>
+              <tbody id="leaderboard-body"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3>Submit a Run</h3>
+          <div id="auth-container" style="margin:14px 0"></div>
+          <div id="run-status" class="status-msg" hidden></div>
+          <form id="run-form" class="form-grid" hidden>
+            <div class="field">
+              <label for="run-name">Adventurer name</label>
+              <input id="run-name" type="text" required maxlength="40" placeholder="e.g. WardenKai">
+            </div>
+            <div class="field">
+              <label for="run-level">Stage</label>
+              <select id="run-level" required></select>
+            </div>
+            <div class="row-2">
+              <div class="field">
+                <label for="run-time">Clear time (mm:ss.ms)</label>
+                <input id="run-time" type="text" required placeholder="01:42.50">
+              </div>
+              <div class="field">
+                <label for="run-deaths">Deaths</label>
+                <input id="run-deaths" type="number" min="0" max="9999" value="0" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="run-notes">Run notes (optional)</label>
+              <input id="run-notes" type="text" maxlength="160" placeholder="No-shrink shortcut, first clear...">
+            </div>
+            <button type="submit" class="btn solid">Record Clear Time</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="feedback">
+    <div class="wrap">
+      <div class="head rv">
+        <span class="kicker">Playtester hall</span>
+        <h2>Share your feedback</h2>
+        <p>Played Synapse? Leave a review, bug report, or level suggestion directly to the database.</p>
+      </div>
+
+      <div class="panel-grid rv">
+        <div class="panel">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px">
+            <h3>Recent Notes</h3>
+            <div class="field" style="min-width:170px">
+              <select id="fb-filter" aria-label="Filter feedback by category">
+                <option value="all">All categories</option>
+                <option value="review">Reviews</option>
+                <option value="bug">Bug reports</option>
+                <option value="suggestion">Suggestions</option>
+              </select>
+            </div>
+          </div>
+          <div id="feedback-list" class="feedback-list"></div>
+        </div>
+
+        <div class="panel">
+          <h3>Leave Feedback</h3>
+          <p style="margin-bottom:16px">No account required—or sign in above to manage your own notes.</p>
+          <div id="feedback-status" class="status-msg" hidden style="margin-bottom:14px"></div>
+          <form id="feedback-form" class="form-grid">
+            <div class="field">
+              <label for="fb-name">Your name</label>
+              <input id="fb-name" type="text" required maxlength="60" placeholder="Playtester name">
+            </div>
+            <div class="field">
+              <label for="fb-level">Stage</label>
+              <select id="fb-level"></select>
+            </div>
+            <div class="row-2">
+              <div class="field">
+                <label for="fb-category">Category</label>
+                <select id="fb-category">
+                  <option value="review">Review</option>
+                  <option value="bug">Bug report</option>
+                  <option value="suggestion">Suggestion</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="fb-rating">Rating</label>
+                <select id="fb-rating">
+                  <option value="5">5 / 5 Stars</option>
+                  <option value="4">4 / 5 Stars</option>
+                  <option value="3">3 / 5 Stars</option>
+                  <option value="2">2 / 5 Stars</option>
+                  <option value="1">1 / 5 Stars</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="fb-comment">Feedback</label>
+              <textarea id="fb-comment" required minlength="3" maxlength="600" placeholder="What worked well, or what felt tricky?"></textarea>
+            </div>
+            <button type="submit" class="btn solid">Post Feedback</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="team">
+    <div class="wrap">
+      <div class="head rv">
+        <span class="kicker">The team</span>
+        <h2>Who built it</h2>
+        <p>Three people, each owning a part of the game.</p>
+      </div>
+      <div class="team">
+        <div class="card rv"><div class="mono" aria-hidden="true">T</div><h3>Teh Yang Han</h3><div class="role">Game Developer</div><ul><li>Game mechanics</li><li>Unity scripting</li><li>Game implementation</li></ul></div>
+        <div class="card rv"><div class="mono" aria-hidden="true">L</div><h3>Loi Tan Ming</h3><div class="role">Game Designer</div><ul><li>Level design</li><li>VFX design</li></ul></div>
+        <div class="card rv"><div class="mono" aria-hidden="true">C</div><h3>Chiah Hui</h3><div class="role">Game Designer</div><ul><li>SFX design</li><li>UI/UX design</li></ul></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h3 style="font-size:36px">Synapse</h3>
+    <p>Made by Teh Yang Han, Loi Tan Ming and Chiah Hui.</p>
+    <a class="btn ghost" href="#top">Back to top</a>
+  </div>
+</footer>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
