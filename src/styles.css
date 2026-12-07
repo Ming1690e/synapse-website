@@ -882,6 +882,58 @@ h2 {
   box-shadow: 0 24px 50px -24px rgba(226, 180, 95, .35);
 }
 
+
+/* team portraits */
+.card.member {
+  padding: 14px 14px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.portrait {
+  margin: 0;
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: 999px 999px var(--r2) var(--r2);
+  border: 1px solid rgba(232, 180, 90, .35);
+  background: var(--surf);
+}
+
+.portrait::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(to top, rgba(22, 17, 13, .75), transparent 38%),
+    linear-gradient(rgba(232, 180, 90, .08), rgba(154, 123, 224, .08));
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+
+.portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: grayscale(.2) sepia(.18) contrast(1.05) brightness(.95);
+  transition: transform .8s var(--ease), filter .6s;
+}
+
+.card.member:hover .portrait img {
+  transform: scale(1.04);
+  filter: grayscale(0) sepia(.1) contrast(1.05) brightness(1);
+}
+
+.member .info {
+  padding: 0 14px;
+}
+
+.member h3 {
+  font-size: 30px;
+}
+
 .mono {
   width: 56px;
   height: 56px;
