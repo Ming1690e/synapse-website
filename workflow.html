@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Our Workflow – Synapse development journey</title>
+<meta name="description" content="How the Synapse team built the game, chapter by chapter, with tools, people and evidence.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Alegreya:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/src/styles.css">
+</head>
+<body class="page-workflow">
+<nav aria-label="Main">
+  <div class="in">
+    <a class="home-btn" href="index.html" aria-label="Back to the Synapse homepage"><svg class="home-ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5a1 1 0 0 0 1 1H10v-6h4v6h3.5a1 1 0 0 0 1-1V10"/></svg><span>Home</span></a>
+    <ul>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#chapters">Chapters</a></li>
+      <li><a href="#team">Team</a></li>
+    </ul>
+  </div>
+  <div id="bar"></div>
+</nav>
+
+<main>
+  <section id="journey">
+    <div class="wrap">
+      <header class="jhero">
+        <img class="jhero-bg" src="assets/level-1-prison-spire-large.webp" alt="" width="1800" height="798" decoding="async">
+        <div class="jhero-in">
+          <span class="kicker">Project workflow</span>
+          <h1>Our workflow</h1>
+          <p>How three people built Synapse, chapter by chapter: what we did, which tools we used and who worked on each part.</p>
+          <ul class="j-stats" id="j-stats" aria-label="Project summary"></ul>
+        </div>
+      </header>
+
+      <div class="j-section" id="overview">
+        <h2 class="sub3">Project overview</h2>
+        <div class="j-overview">
+          <p class="j-lead">Synapse is a first-person 3D puzzle adventure for PC, set in a medieval dungeon. Its central idea is shrinking: a small body reaches places a large one cannot, and enemies react to your size.</p>
+          <dl class="about-facts">
+            <div><dt>Team</dt><dd>Three developers: one game developer and two game designers</dd></div>
+            <div><dt>Game engine</dt><dd>Unity</dd></div>
+            <div><dt>Scope</dt><dd>A tutorial and three levels, eight achievements and three lore books</dd></div>
+            <div><dt>Website</dt><dd>Vite, Supabase and GitHub Pages</dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="j-section" id="chapters">
+        <h2 class="sub3">The nine chapters</h2>
+        <p class="j-note">Choose a chapter to jump to it. Each one opens to show what was done.</p>
+        <ol class="j-index" id="j-index" aria-label="Chapters"></ol>
+
+        <div class="j-toolbar">
+          <div class="field j-search">
+            <label for="j-search">Search chapters</label>
+            <input id="j-search" type="search" placeholder="Try &ldquo;Unity&rdquo; or &ldquo;level&rdquo;" autocomplete="off">
+          </div>
+          <div class="j-filters" id="j-filters" role="group" aria-label="Filter by category"></div>
+          <div class="j-bulk">
+            <button type="button" class="btn ghost sm" id="j-expand">Open all</button>
+            <button type="button" class="btn ghost sm" id="j-collapse">Close all</button>
+          </div>
+        </div>
+        <p class="j-count" id="j-count" aria-live="polite"></p>
+        <div id="j-chapters"></div>
+        <p class="empty-state" id="j-empty" hidden>No chapter matches that search. Clear the search or choose &ldquo;All&rdquo;.</p>
+      </div>
+
+      <div class="j-section" id="team">
+        <h2 class="sub3">Who did what</h2>
+        <div class="j-team" id="j-team"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div class="foot-brand">
+      <img src="assets/logo.webp" alt="Synapse" width="1500" height="500" loading="lazy">
+      <p>A first-person 3D puzzle adventure in a medieval dungeon. Shrink, climb, and think your way out.</p>
+    </div>
+    <div class="foot-nav" role="navigation" aria-label="Footer">
+      <a href="index.html">Home</a><a href="index.html#levels">Levels</a><a href="index.html#gallery">Gallery</a><a href="index.html#play">Play</a><a href="index.html#leaderboard">Champions</a><a href="index.html#feedback">Feedback</a><a href="index.html#team">Team</a>
+    </div>
+    <div class="foot-credit">
+      <p>Made by Teh Yang Han, Loi Tan Ming and Chiah Hui.</p>
+      <p class="small-note">&copy; 2026 the Synapse team. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="/src/workflow.js"></script>
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Leave feedback – Synapse</title>
+<meta name="description" content="Rate Synapse, leave a comment and read what other players think. No account needed.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Alegreya:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/src/styles.css">
+</head>
+<body class="page-workflow page-feedback">
+<nav aria-label="Main">
+  <div class="in">
+    <a class="home-btn" href="index.html" aria-label="Back to the Synapse homepage"><svg class="home-ico" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5a1 1 0 0 0 1 1H10v-6h4v6h3.5a1 1 0 0 0 1-1V10"/></svg><span>Home</span></a>
+    <ul>
+      <li><a href="#rate">Rate the game</a></li>
+      <li><a href="#reviews">What players say</a></li>
+    </ul>
+  </div>
+  <div id="bar"></div>
+</nav>
+
+<main>
+  <section id="rate">
+    <div class="wrap">
+      <header class="fbhero">
+        <span class="kicker">Playtester hall</span>
+        <h1>Leave feedback</h1>
+        <p>Played Synapse? Answer eight quick questions and add a comment if you like. No account needed, and you can stay anonymous.</p>
+      </header>
+
+      <form id="feedback-form" class="fbform" novalidate>
+        <div id="feedback-status" class="status-msg" hidden role="status"></div>
+
+        <div class="fb-about">
+          <div class="field">
+            <label for="fb-name">Your name <span class="opt">(optional)</span></label>
+            <input id="fb-name" type="text" maxlength="60" autocomplete="nickname" placeholder="Leave blank to stay anonymous">
+          </div>
+          <div class="field">
+            <label for="fb-level">Which stage are you rating?</label>
+            <select id="fb-level"></select>
+          </div>
+          <div class="field">
+            <label for="fb-category">What are you sharing?</label>
+            <select id="fb-category">
+              <option value="review">A review</option>
+              <option value="bug">A bug report</option>
+              <option value="suggestion">A suggestion</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="q-head">
+          <h2>Rate your experience</h2>
+          <p class="q-count" id="q-count" aria-live="polite">0 of 8 answered</p>
+        </div>
+        <div class="q-bar" aria-hidden="true"><i id="q-bar-fill"></i></div>
+        <ol class="q-list" id="q-list"></ol>
+
+        <div class="field fb-comment-field">
+          <label for="fb-comment">Anything else you want to tell us? <span class="opt">(optional)</span></label>
+          <textarea id="fb-comment" maxlength="600" placeholder="What worked well, what felt tricky, what would you change?"></textarea>
+          <span class="counter" id="fb-counter" aria-hidden="true">0 / 600</span>
+        </div>
+
+        <div class="fb-submit">
+          <button type="submit" class="btn solid" id="fb-send">Send feedback</button>
+          <p class="small-note">Your comment is public. If you leave the name blank it shows as &ldquo;Anonymous&rdquo;.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="head">
+        <span class="kicker">Community</span>
+        <h2>What players say</h2>
+      </div>
+      <div class="rv-top">
+        <div class="rv-sum" id="rv-sum" aria-live="polite"></div>
+        <div class="field rv-filter">
+          <label for="fb-filter">Show</label>
+          <select id="fb-filter">
+            <option value="all">Everything</option>
+            <option value="review">Reviews</option>
+            <option value="bug">Bug reports</option>
+            <option value="suggestion">Suggestions</option>
+          </select>
+        </div>
+      </div>
+      <div id="feedback-list" class="feedback-list" aria-live="polite"></div>
+      <div class="rv-more"><button type="button" class="btn ghost" id="rv-more" hidden>Show more comments</button></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div class="foot-brand">
+      <img src="assets/logo.webp" alt="Synapse" width="1500" height="500" loading="lazy">
+      <p>A first-person 3D puzzle adventure in a medieval dungeon. Shrink, climb, and think your way out.</p>
+    </div>
+    <div class="foot-nav" role="navigation" aria-label="Footer">
+      <a href="index.html">Home</a><a href="index.html#levels">Levels</a><a href="index.html#gallery">Gallery</a><a href="index.html#play">Play</a><a href="feedback.html">Leave feedback</a><a href="index.html#team">Team</a>
+    </div>
+    <div class="foot-credit">
+      <p>Made by Teh Yang Han, Loi Tan Ming and Chiah Hui.</p>
+      <p class="small-note">&copy; 2026 the Synapse team. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="/src/feedback.js"></script>
+</body>
+</html>

@@ -10,21 +10,26 @@
 <body>
 <nav aria-label="Main">
   <div class="in">
-    <a class="brand" href="#top"><img src="assets/brand-icon.webp" alt="" width="96" height="63">Synapse</a>
+    <a class="brand" href="#top"><img src="assets/brand-icon.webp" alt="" width="96" height="63"><span class="brand-t">Synapse</span></a>
     <ul>
-      <li><a href="#preview">Preview</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#preview">Trailer</a></li>
       <li><a href="#mechanic">Mechanic</a></li>
       <li><a href="#levels">Levels</a></li>
-      <li><a href="#leaderboard">Leaderboard</a></li>
-      <li><a href="#feedback">Feedback</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#play">Play</a></li>
       <li><a href="#team">Team</a></li>
+      <li><a href="workflow.html">Workflow</a></li>
     </ul>
+    <a class="nav-cta" href="feedback.html">Leave feedback</a>
   </div>
   <div id="bar"></div>
 </nav>
 <div id="torch"></div>
 
 <header class="hero" id="top">
+  <img class="hero-bg" src="assets/hero-fortress.webp" alt="" width="1600" height="957" fetchpriority="high" decoding="async">
+  <div class="hero-shade" aria-hidden="true"></div>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <defs>
       <linearGradient id="gFo" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffb347"/><stop offset=".55" stop-color="#f06a1e"/><stop offset="1" stop-color="#c8321a"/></linearGradient>
@@ -43,12 +48,15 @@
     <svg viewBox="0 0 80 180"><path d="M26 138C10 138 8 116 22 110M54 138C70 138 72 116 58 110" fill="none" stroke="url(#gFe)" stroke-width="4" stroke-linecap="round"/><rect x="27" y="112" width="26" height="54" rx="7" fill="url(#gFe)"/><circle cx="33" cy="122" r="2" fill="#c9b99f"/><circle cx="47" cy="122" r="2" fill="#c9b99f"/><circle cx="33" cy="156" r="2" fill="#c9b99f"/><circle cx="47" cy="156" r="2" fill="#c9b99f"/><path d="M32 78h16l2 90H30z" fill="url(#gWd)"/><path d="M31 88h18M31 96h18M31 104h18" stroke="#1d130c" stroke-width="2.4" opacity=".8"/><rect x="23" y="130" width="34" height="6" rx="3" fill="url(#gFe)"/><rect x="23" y="148" width="34" height="6" rx="3" fill="url(#gFe)"/><path d="M17 52h46l-8 30q-15 9-30 0z" fill="url(#gFe)"/><path d="M22 66q18 6 36 0M26 76q14 5 28 0" fill="none" stroke="#14100e" stroke-width="2" opacity=".7"/><ellipse cx="40" cy="52" rx="23" ry="5.5" fill="#2a2018"/><ellipse cx="40" cy="52" rx="19" ry="3.6" fill="#ffb347"/><g class="f1" filter="url(#fBl)"><path d="M40 4C45 17 59 25 57 42c-1 8-8 12-17 12s-16-4-17-12C21 27 35 20 40 4z" fill="url(#gFo)"/></g><g class="f4"><path d="M24 44c-6-9-1-18 3-26 1 9 7 14 6 24z" fill="url(#gFo)" opacity=".9"/><path d="M56 44c6-9 1-18-3-26-1 9-7 14-6 24z" fill="url(#gFo)" opacity=".9"/></g><g class="f2"><path d="M40 16c4 10 12 15 11 27-1 6-5 10-11 10s-10-4-11-10c-1-12 7-17 11-27z" fill="url(#gFm)"/></g><g class="f3"><path d="M40 30c3 6 6 10 5 17-1 4-3 6-5 6s-4-2-5-6c-1-7 2-11 5-17z" fill="#fff6d8"/></g></svg>
   </div>
   <h1><img class="logo" src="assets/logo.webp" alt="Synapse" width="1500" height="500"></h1>
-  <p class="tagline">A 3D puzzle adventure in a medieval dungeon.</p>
-  <p class="sub">Shrink, climb, and think your way out.</p>
+  <p class="tagline">Change your size. Change your fate.</p>
+  <p class="sub">Imprisoned within a magical dungeon, you carry an ancient relic that changes your body. Explore forgotten chambers, solve the puzzles in your way and find out what the spire is hiding.</p>
+  <ul class="facts" aria-label="Game facts">
+    <li>First-person</li><li>Puzzle adventure</li><li>Single player</li><li>3D fantasy</li><li>PC</li>
+  </ul>
   <div class="ctas">
-    <a class="btn solid" href="#preview">Watch the preview</a>
+    <a class="btn solid" href="#preview">Watch the trailer</a>
     <a class="btn ghost" href="#levels">Explore the levels</a>
-    <a class="btn ghost" href="#feedback">Leave playtest feedback</a>
+    <a class="btn ghost" href="#play">How to play</a>
   </div>
   <a class="down" id="down" href="#preview" aria-label="Scroll down to the preview">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
@@ -56,10 +64,33 @@
 </header>
 
 <main>
+  <section id="about">
+    <div class="wrap">
+      <div class="head rv">
+        <span class="kicker">About the game</span>
+        <h2>A prison you have to outgrow by shrinking</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-story rv">
+          <p class="lead">You wake in a shallow cell at the base of the Prison Spire. Nothing about the way out is obvious, and the only thing in your favour is an amulet that lets you shrink.</p>
+          <p>From there the route runs up the spire, through a cave with a hunter in it, and into the Warmage Court. Each stage asks you to use the same small set of tools in a different way. At the end, the Crown of Captivity decides who leaves as the jailer and who as the prisoner.</p>
+        </div>
+        <dl class="about-facts rv">
+          <div><dt>Genre</dt><dd>First-person 3D puzzle adventure with exploration</dd></div>
+          <div><dt>Setting</dt><dd>Medieval fantasy dungeon</dd></div>
+          <div><dt>Goal</dt><dd>Escape through four stages: a tutorial and three levels</dd></div>
+          <div><dt>What is different</dt><dd>Shrinking changes what you can reach, how high you jump and how enemies treat you</dd></div>
+          <div><dt>Platform</dt><dd>PC, single player</dd></div>
+          <div><dt>Made for</dt><dd>Puzzle and exploration players aged 15 to 30</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
   <section id="preview">
     <div class="wrap">
       <div class="head rv">
-        <span class="kicker">30-second preview</span>
+        <span class="kicker">Trailer</span>
         <h2>See it in motion</h2>
         <p>A quick look at Synapse, from the first cell to the court.</p>
       </div>
@@ -71,20 +102,113 @@
 
   <section id="mechanic">
     <div class="wrap">
-      <div class="demo">
-        <div class="rv">
+      <div class="shrink">
+        <div class="shrink-copy rv">
           <span class="kicker">Core mechanic</span>
-          <h2>One ability changes every room</h2>
-          <p>Collect the amulet and you can shrink to a fifth of your size. Small, you slip through gaps and jump higher (5 m instead of 2 m), but your view narrows and the ability has a cooldown. Try it.</p>
-          <button class="btn" id="shrink" style="margin-top:26px" aria-pressed="false">Shrink</button>
+          <h2>Experience our gameplay</h2>
+          <p>Collect the amulet and you can shrink to a fifth of your size. Small, you slip through gaps and jump higher (5 m instead of 2 m), but your view narrows and the ability has a cooldown. Click the button to try it.</p>
         </div>
-        <div class="stage rv" id="stage" role="img" aria-label="A figure shrinks to cross a narrow gap">
-          <div class="wall" style="left:0;width:46%"></div>
-          <div class="gap"></div>
-          <div class="wall" style="right:0;width:46%"></div>
-          <div class="fig"></div>
-          <div class="state" id="state">Normal size</div>
+
+        <div class="fp rv" id="stage" role="group" aria-label="A dark stone wall with one narrow, glowing passage. Click the button to shrink and move into the light.">
+          <svg class="fp-svg" viewBox="0 0 1000 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="fpBricks" width="80" height="40" patternUnits="userSpaceOnUse">
+      <rect width="80" height="40" fill="#14110d"/>
+      <rect x="1" y="1" width="78" height="18" fill="#1f1a14"/>
+      <rect x="-39" y="21" width="78" height="18" fill="#1a1611"/>
+      <rect x="41" y="21" width="78" height="18" fill="#221c15"/>
+      <path d="M0 0H80M0 20H80M40 20V40M0 40H80" stroke="#060504" stroke-width="2.2" fill="none"/>
+    </pattern>
+    <pattern id="fpShade" width="320" height="160" patternUnits="userSpaceOnUse"><rect x="140" y="130" width="80" height="20" fill="#000" opacity="0.03"/><rect x="160" y="130" width="80" height="20" fill="#000" opacity="0.07"/><rect x="250" y="80" width="60" height="20" fill="#e8b45a" opacity="0.07"/><rect x="30" y="70" width="60" height="20" fill="#000" opacity="0.05"/><rect x="170" y="120" width="80" height="20" fill="#e8b45a" opacity="0.05"/><rect x="190" y="60" width="60" height="20" fill="#e8b45a" opacity="0.07"/><rect x="190" y="0" width="80" height="20" fill="#000" opacity="0.05"/><rect x="10" y="30" width="40" height="20" fill="#e8b45a" opacity="0.05"/><rect x="240" y="70" width="60" height="20" fill="#000" opacity="0.07"/><rect x="160" y="30" width="80" height="20" fill="#000" opacity="0.03"/><rect x="0" y="100" width="40" height="20" fill="#000" opacity="0.04"/><rect x="130" y="80" width="40" height="20" fill="#e8b45a" opacity="0.04"/><rect x="100" y="120" width="40" height="20" fill="#e8b45a" opacity="0.04"/><rect x="0" y="10" width="80" height="20" fill="#000" opacity="0.03"/><rect x="30" y="130" width="60" height="20" fill="#000" opacity="0.05"/><rect x="0" y="130" width="80" height="20" fill="#000" opacity="0.07"/><rect x="60" y="0" width="60" height="20" fill="#000" opacity="0.03"/><rect x="130" y="10" width="80" height="20" fill="#e8b45a" opacity="0.07"/><rect x="240" y="100" width="60" height="20" fill="#000" opacity="0.05"/><rect x="90" y="50" width="40" height="20" fill="#000" opacity="0.05"/><rect x="40" y="30" width="80" height="20" fill="#000" opacity="0.05"/><rect x="10" y="70" width="60" height="20" fill="#000" opacity="0.07"/><rect x="140" y="80" width="40" height="20" fill="#e8b45a" opacity="0.07"/><rect x="130" y="100" width="60" height="20" fill="#000" opacity="0.03"/><rect x="130" y="30" width="40" height="20" fill="#000" opacity="0.04"/><rect x="280" y="0" width="40" height="20" fill="#000" opacity="0.03"/><rect x="270" y="90" width="80" height="20" fill="#e8b45a" opacity="0.05"/><rect x="10" y="20" width="40" height="20" fill="#000" opacity="0.04"/><rect x="0" y="120" width="80" height="20" fill="#000" opacity="0.04"/><rect x="120" y="10" width="40" height="20" fill="#000" opacity="0.07"/><rect x="180" y="100" width="40" height="20" fill="#000" opacity="0.04"/><rect x="110" y="90" width="60" height="20" fill="#000" opacity="0.03"/><rect x="260" y="90" width="40" height="20" fill="#000" opacity="0.07"/><rect x="200" y="20" width="60" height="20" fill="#000" opacity="0.07"/><rect x="230" y="30" width="40" height="20" fill="#e8b45a" opacity="0.07"/><rect x="210" y="60" width="60" height="20" fill="#e8b45a" opacity="0.05"/><rect x="130" y="0" width="40" height="20" fill="#000" opacity="0.05"/><rect x="160" y="40" width="40" height="20" fill="#e8b45a" opacity="0.03"/><rect x="80" y="60" width="80" height="20" fill="#000" opacity="0.04"/><rect x="160" y="20" width="80" height="20" fill="#000" opacity="0.07"/></pattern>
+    <radialGradient id="fpGlow"><stop offset="0" stop-color="#ffb04a" stop-opacity=".55"/><stop offset=".55" stop-color="#e8873a" stop-opacity=".16"/><stop offset="1" stop-color="#e8873a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="fpChamber" cx=".5" cy=".78" r=".75"><stop offset="0" stop-color="#ffd98a"/><stop offset=".3" stop-color="#d98e34"/><stop offset=".65" stop-color="#6e3b12"/><stop offset="1" stop-color="#140b05"/></radialGradient>
+    <linearGradient id="fpFloor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#130f0b"/><stop offset=".5" stop-color="#0c0907"/><stop offset="1" stop-color="#0d0b09"/></linearGradient>
+    <radialGradient id="fpPool" cx=".5" cy=".1" r=".9"><stop offset="0" stop-color="#ffd27a" stop-opacity=".75"/><stop offset=".5" stop-color="#e8b45a" stop-opacity=".22"/><stop offset="1" stop-color="#e8b45a" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fpShaft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe2a0" stop-opacity=".0"/><stop offset="1" stop-color="#ffe2a0" stop-opacity=".5"/></linearGradient>
+    <radialGradient id="fpStone" cx=".35" cy=".3" r=".9"><stop offset="0" stop-color="#6a5e4f"/><stop offset="1" stop-color="#241d16"/></radialGradient>
+    <linearGradient id="fpFlameO" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffb347"/><stop offset=".55" stop-color="#f06a1e"/><stop offset="1" stop-color="#c8321a"/></linearGradient>
+    <linearGradient id="fpFlameI" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fff0b8"/><stop offset="1" stop-color="#ffa63a"/></linearGradient>
+    <radialGradient id="fpGold"><stop offset="0" stop-color="#ffc766" stop-opacity=".55"/><stop offset=".5" stop-color="#e8943a" stop-opacity=".14"/><stop offset="1" stop-color="#e8943a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="fpCore"><stop offset="0" stop-color="#fff6d6" stop-opacity=".95"/><stop offset=".4" stop-color="#ffd27a" stop-opacity=".4"/><stop offset="1" stop-color="#ffd27a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="fpFlood"><stop offset="0" stop-color="#fffbe8" stop-opacity="1"/><stop offset=".5" stop-color="#ffe3a1" stop-opacity=".55"/><stop offset="1" stop-color="#ffe3a1" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fpCeil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#050403"/><stop offset="1" stop-color="#0d0b09" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1000" height="560" fill="#0d0b09"/>
+
+  <g class="fp-chamber">
+    <rect x="-700" y="-400" width="2400" height="880" fill="url(#fpChamber)"/>
+    <path d="M320 470 V300 Q320 180 500 180 Q680 180 680 300 V470 Z" fill="#150c06" opacity=".85"/>
+    <path d="M380 470 V318 Q380 238 500 238 Q620 238 620 318 V470 Z" fill="#e8a94a" opacity=".55"/>
+    <path d="M430 470 V350 Q430 306 500 306 Q570 306 570 350 V470 Z" fill="#ffe9b0" opacity=".6"/>
+    <g fill="#150c06" opacity=".85"><rect x="366" y="270" width="18" height="200"/><rect x="616" y="270" width="18" height="200"/></g>
+    <rect x="448.0" y="396" width="104" height="14" fill="#ffd98a" opacity=".5"/><rect x="448.0" y="410" width="104" height="6" fill="#241508" opacity=".85"/><rect x="436.0" y="414" width="128" height="14" fill="#ffd98a" opacity=".5"/><rect x="436.0" y="428" width="128" height="6" fill="#241508" opacity=".85"/><rect x="424.0" y="432" width="152" height="14" fill="#ffd98a" opacity=".5"/><rect x="424.0" y="446" width="152" height="6" fill="#241508" opacity=".85"/><rect x="412.0" y="450" width="176" height="14" fill="#ffd98a" opacity=".5"/><rect x="412.0" y="464" width="176" height="6" fill="#241508" opacity=".85"/>
+    <rect x="300" y="446" width="400" height="24" fill="#ffd98a" opacity=".28"/>
+    <ellipse class="fp-flood" cx="500" cy="400" rx="150" ry="120" fill="url(#fpFlood)"/>
+    <polygon points="430,-200 470,-200 560,470 380,470" fill="url(#fpShaft)" opacity=".5"/>
+    <polygon points="540,-200 580,-200 700,470 560,470" fill="url(#fpShaft)" opacity=".35"/>
+  </g>
+
+  <g class="fp-world">
+    <path fill-rule="evenodd" d="M-1600 -900 H2600 V470 H-1600 Z M455 470 V408 Q455 365 500 365 Q545 365 545 408 V470 Z" fill="url(#fpBricks)"/>
+    <path fill-rule="evenodd" d="M-1600 -900 H2600 V470 H-1600 Z M455 470 V408 Q455 365 500 365 Q545 365 545 408 V470 Z" fill="url(#fpShade)"/>
+    <rect x="-1600" y="-900" width="4200" height="1100" fill="url(#fpCeil)" opacity=".7"/>
+    <g fill="#1d1812" stroke="#0d0b09" stroke-width="2">
+      <rect x="226" y="-900" width="64" height="1370"/><rect x="710" y="-900" width="64" height="1370"/>
+    </g>
+    <g fill="#e8b45a" opacity=".1"><rect x="226" y="-900" width="5" height="1370"/><rect x="769" y="-900" width="5" height="1370"/></g>
+    <g class="fp-torch" transform="translate(0 30)">
+      <path d="M396 392 h18 l-3 26 h-12z" fill="#16110d" stroke="#050403" stroke-width="1.2"/>
+      <path d="M391 388 h28 l-4 7 h-20z" fill="#241b13" stroke="#050403" stroke-width="1"/>
+      <rect x="403" y="416" width="4" height="30" fill="#16110d"/>
+      <circle class="fp-ember" cx="405" cy="386" r="2.4" fill="#ff9a3c"/>
+    </g><g class="fp-torch" transform="translate(0 30)">
+      <path d="M586 392 h18 l-3 26 h-12z" fill="#16110d" stroke="#050403" stroke-width="1.2"/>
+      <path d="M581 388 h28 l-4 7 h-20z" fill="#241b13" stroke="#050403" stroke-width="1"/>
+      <rect x="593" y="416" width="4" height="30" fill="#16110d"/>
+      <circle class="fp-ember" cx="595" cy="386" r="2.4" fill="#ff9a3c"/>
+    </g>
+    <g class="fp-rune" fill="none" stroke="#9a7be0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M500 322 V338 M488 330 H512 M492 322 L508 338 M508 322 L492 338"/><circle cx="500" cy="330" r="16"/>
+    </g>
+    <circle class="fp-wallglow" cx="500" cy="430" r="230" fill="url(#fpGold)"/>
+    <circle class="fp-bloom" cx="500" cy="430" r="120" fill="url(#fpCore)"/>
+    <path class="fp-rim" d="M455 470 V408 Q455 365 500 365 Q545 365 545 408 V470 Z" fill="none" stroke="#ffd27a" stroke-width="3"/>
+    <polygon points="455,470 545,470 700,560 300,560" fill="url(#fpPool)" class="fp-spill"/>
+
+    <rect x="-1600" y="470" width="4200" height="1200" fill="url(#fpFloor)"/>
+    <g stroke="#060504" stroke-width="2.4" fill="none" opacity="1"><line x1="-300" y1="470" x2="-1516" y2="1000"/><line x1="-200" y1="470" x2="-1264" y2="1000"/><line x1="-100" y1="470" x2="-1012" y2="1000"/><line x1="0" y1="470" x2="-760" y2="1000"/><line x1="100" y1="470" x2="-508" y2="1000"/><line x1="200" y1="470" x2="-256" y2="1000"/><line x1="300" y1="470" x2="-4" y2="1000"/><line x1="400" y1="470" x2="248" y2="1000"/><line x1="500" y1="470" x2="500" y2="1000"/><line x1="600" y1="470" x2="752" y2="1000"/><line x1="700" y1="470" x2="1004" y2="1000"/><line x1="800" y1="470" x2="1256" y2="1000"/><line x1="900" y1="470" x2="1508" y2="1000"/><line x1="1000" y1="470" x2="1760" y2="1000"/><line x1="1100" y1="470" x2="2012" y2="1000"/><line x1="1200" y1="470" x2="2264" y2="1000"/><line x1="1300" y1="470" x2="2516" y2="1000"/><line x1="-900" y1="484" x2="1900" y2="484"/><line x1="-900" y1="505" x2="1900" y2="505"/><line x1="-900" y1="535" x2="1900" y2="535"/><line x1="-900" y1="580" x2="1900" y2="580"/><line x1="-900" y1="645" x2="1900" y2="645"/><line x1="-900" y1="740" x2="1900" y2="740"/><line x1="-900" y1="870" x2="1900" y2="870"/></g>
+    <ellipse cx="500" cy="500" rx="190" ry="26" fill="url(#fpPool)"/>
+    <ellipse cx="332" cy="478" rx="18.75" ry="9.3" fill="url(#fpStone)" stroke="#0d0b09" stroke-width="1.1"/><ellipse cx="328.25" cy="474.7" rx="8.25" ry="3.3" fill="#e8b45a" opacity=".18"/><ellipse cx="372" cy="481" rx="8.75" ry="4.34" fill="url(#fpStone)" stroke="#0d0b09" stroke-width="0.6"/><ellipse cx="370.25" cy="479.46" rx="3.8500000000000005" ry="1.54" fill="#e8b45a" opacity=".18"/><ellipse cx="300" cy="485" rx="11.25" ry="5.58" fill="url(#fpStone)" stroke="#0d0b09" stroke-width="0.6"/><ellipse cx="297.75" cy="483.02" rx="4.95" ry="1.98" fill="#e8b45a" opacity=".18"/><ellipse cx="640" cy="480" rx="30.0" ry="14.879999999999999" fill="url(#fpStone)" stroke="#0d0b09" stroke-width="1.7"/><ellipse cx="634.0" cy="474.72" rx="13.200000000000001" ry="5.28" fill="#e8b45a" opacity=".18"/><ellipse cx="700" cy="484" rx="13.75" ry="6.82" fill="url(#fpStone)" stroke="#0d0b09" stroke-width="0.8"/><ellipse cx="697.25" cy="481.58" rx="6.050000000000001" ry="2.42" fill="#e8b45a" opacity=".18"/><ellipse cx="588" cy="484" rx="7.5" ry="3.7199999999999998" fill="url(#fpStone)" stroke="#0d0b09" stroke-width="0.6"/><ellipse cx="586.5" cy="482.68" rx="3.3000000000000003" ry="1.32" fill="#e8b45a" opacity=".18"/><ellipse cx="676" cy="486" rx="6.25" ry="3.1" fill="url(#fpStone)" stroke="#0d0b09" stroke-width="0.6"/><ellipse cx="674.75" cy="484.9" rx="2.75" ry="1.1" fill="#e8b45a" opacity=".18"/>
+  </g>
+</svg>
+          <div class="fp-dust" aria-hidden="true"></div>
+          <div class="fp-dim" aria-hidden="true"></div>
+          <div class="fp-rays" aria-hidden="true"></div>
+          <div class="fp-glints" id="fp-glints" aria-hidden="true"></div>
+          <div class="fp-vig" aria-hidden="true"></div>
+          <div class="fp-fx" id="fp-fx" aria-hidden="true"><i class="fp-flash"></i><i class="fp-ring"></i><i class="fp-streak"></i></div>
+          <span class="fp-cross" aria-hidden="true"></span>
+          <button type="button" class="relic" id="shrink" aria-pressed="false">
+            <span class="relic-text" id="relic-text">Click here</span>
+          </button>
         </div>
+
+        <div class="shrink-foot rv">
+          <p class="consequence" id="consequence" aria-live="polite"><strong>Normal size.</strong> You jump 2 m and the passage is too narrow to enter.</p>
+          <p class="stage-note">An illustration of the mechanic, not gameplay footage. The trailer above shows the real thing.</p>
+        </div>
+      </div>
+
+      <div class="toolkit rv">
+        <h3 class="sub3">Everything else in your toolkit</h3>
+        <ul>
+          <li><h4>Pushable blocks and weight plates</h4><p>Simple physics puzzles from the tutorial onward.</p></li>
+          <li><h4>Cave map and Lantern Soul</h4><p>Sectors fill in as you explore. Closing the chart calls the Lantern Soul.</p></li>
+          <li><h4>Winged boots</h4><p>One airborne charge, enough to cross chipped, crown-shaped ledges.</p></li>
+          <li><h4>Double jump potion</h4><p>Limited extra jumps for the tallest climbs in the Prison Spire.</p></li>
+          <li><h4>Runes and binding stones</h4><p>In the Warmage Court, they open the way to the refuge.</p></li>
+          <li><h4>Hidden shelves and lore</h4><p>Search sconces, shelves and boot pivots. Three lore books are waiting.</p></li>
+        </ul>
       </div>
     </div>
   </section>
@@ -102,7 +226,7 @@
           <span class="kicker">Tutorial</span>
           <h3>Prisoner Trail</h3>
           <p>A chained, open-sky walkway that teaches movement and interaction before anything can go wrong.</p>
-          <img class="art" src="assets/tutorial-prisoner-trail.webp" alt="Cloudy purple sky above the chained walkway" width="760" height="380" loading="lazy">
+          <img class="art" data-full="assets/hero-fortress.webp" src="assets/tutorial-prisoner-trail.webp" alt="A stone fortress walkway with glowing blue runes, hung with heavy chains beneath a stormy purple sky" width="1000" height="598" loading="lazy">
         </div>
         <div class="beats">
           <div class="beat"><h4>Learn the controls</h4><p>Movement, looking and the interact key, with prompts that appear only when something is in reach.</p></div>
@@ -116,6 +240,7 @@
           <span class="kicker">Level 1</span>
           <h3>Prison Spire</h3>
           <p>A tall tower of cells and stone, where you first find out you can shrink.</p>
+          <img class="art" data-full="assets/level-1-prison-spire-large.webp" src="assets/level-1-prison-spire.webp" alt="A ruined stone arena with floating platforms and a treasure chest above a swirling purple void" width="1000" height="443" loading="lazy">
         </div>
         <div class="beats">
           <div class="beat"><h4>Wake in the niche</h4><p>You start in a shallow cell with a barred front and an open side. The spire rises more than three metres above the flagstones.</p></div>
@@ -182,131 +307,55 @@
     </div>
   </section>
 
-  <section id="leaderboard">
+  <section id="gallery">
     <div class="wrap">
       <div class="head rv">
-        <span class="kicker">Speedrun archive</span>
-        <h2>Dungeon Leaderboard</h2>
-        <p>Fastest clear times per stage, stored and protected in Supabase Postgres.</p>
+        <span class="kicker">Gallery</span>
+        <h2>Places you will pass through</h2>
+        <p>Select any image to view it full size.</p>
       </div>
-
-      <div class="panel-grid rv">
-        <div class="panel">
-          <div class="tabs" id="level-tabs" role="tablist" aria-label="Filter leaderboard by level"></div>
-          <div id="leaderboard-status" class="status-msg" hidden></div>
-          <div class="board-table-wrap">
-            <table class="board-table">
-              <thead>
-                <tr>
-                  <th>Rank</th>
-                  <th>Adventurer</th>
-                  <th>Time</th>
-                  <th>Deaths</th>
-                  <th>Recorded</th>
-                </tr>
-              </thead>
-              <tbody id="leaderboard-body"></tbody>
-            </table>
-          </div>
-        </div>
-
-        <div class="panel">
-          <h3>Submit a Run</h3>
-          <div id="auth-container" style="margin:14px 0"></div>
-          <div id="run-status" class="status-msg" hidden></div>
-          <form id="run-form" class="form-grid" hidden>
-            <div class="field">
-              <label for="run-name">Adventurer name</label>
-              <input id="run-name" type="text" required maxlength="40" placeholder="e.g. WardenKai">
-            </div>
-            <div class="field">
-              <label for="run-level">Stage</label>
-              <select id="run-level" required></select>
-            </div>
-            <div class="row-2">
-              <div class="field">
-                <label for="run-time">Clear time (mm:ss.ms)</label>
-                <input id="run-time" type="text" required placeholder="01:42.50">
-              </div>
-              <div class="field">
-                <label for="run-deaths">Deaths</label>
-                <input id="run-deaths" type="number" min="0" max="9999" value="0" required>
-              </div>
-            </div>
-            <div class="field">
-              <label for="run-notes">Run notes (optional)</label>
-              <input id="run-notes" type="text" maxlength="160" placeholder="No-shrink shortcut, first clear...">
-            </div>
-            <button type="submit" class="btn solid">Record Clear Time</button>
-          </form>
-        </div>
+      <div class="gallery rv">
+        <figure class="g wide"><button type="button" class="g-open" data-full="assets/hero-fortress.webp" data-cap="Prisoner Trail: the chained walkway under a stormy sky"><img src="assets/tutorial-prisoner-trail.webp" alt="A stone fortress walkway with glowing blue runes, hung with heavy chains beneath a stormy purple sky" width="1000" height="598" loading="lazy"></button><figcaption>Prisoner Trail: the chained walkway under a stormy sky</figcaption></figure>
+        <figure class="g wide"><button type="button" class="g-open" data-full="assets/level-1-prison-spire-large.webp" data-cap="Prison Spire: the floating arena above the void"><img src="assets/level-1-prison-spire.webp" alt="A ruined stone arena with floating platforms and a treasure chest above a swirling purple void" width="1000" height="443" loading="lazy"></button><figcaption>Prison Spire: the floating arena above the void</figcaption></figure>
+                <figure class="g"><button type="button" class="g-open" data-full="assets/level-2-cave.webp" data-cap="The Cave: a glowing waterfall, crystals and a wall torch"><img src="assets/level-2-cave.webp" alt="A cave with a glowing waterfall, crystals and a wall torch" width="581" height="391" loading="lazy"></button><figcaption>The Cave: waterfall, crystals and a wall torch</figcaption></figure>
+        <figure class="g"><button type="button" class="g-open" data-full="assets/level-3-warmage-court.webp" data-cap="Warmage Court: a hooded mage casting a spell beside a cliff"><img src="assets/level-3-warmage-court.webp" alt="A hooded mage casting a spell beside a cliff, lit by torches" width="760" height="428" loading="lazy"></button><figcaption>Warmage Court: the mage beside the cliff</figcaption></figure>
+        <figure class="g"><button type="button" class="g-open" data-full="assets/level-2-winged-boots.webp" data-cap="The winged boots, found in the Cave"><img src="assets/level-2-winged-boots.webp" alt="A pair of winged leather boots on a stone floor" width="500" height="252" loading="lazy"></button><figcaption>The winged boots</figcaption></figure>
+        <figure class="g todo" aria-label="Placeholder: capture needed"><div class="ph"><span>Capture needed</span><small>The shrink transformation in game</small></div></figure>
       </div>
+      <dialog id="lightbox" aria-label="Image viewer">
+        <figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
+        <button type="button" class="lb-close" id="lb-close" aria-label="Close image viewer">Close</button>
+      </dialog>
     </div>
   </section>
 
-  <section id="feedback">
+  <section id="play">
     <div class="wrap">
       <div class="head rv">
-        <span class="kicker">Playtester hall</span>
-        <h2>Share your feedback</h2>
-        <p>Played Synapse? Leave a review, bug report, or level suggestion directly to the database.</p>
+        <span class="kicker">Play</span>
+        <h2>Download and controls</h2>
       </div>
-
-      <div class="panel-grid rv">
+      <div class="play-grid rv">
         <div class="panel">
-          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px">
-            <h3>Recent Notes</h3>
-            <div class="field" style="min-width:170px">
-              <select id="fb-filter" aria-label="Filter feedback by category">
-                <option value="all">All categories</option>
-                <option value="review">Reviews</option>
-                <option value="bug">Bug reports</option>
-                <option value="suggestion">Suggestions</option>
-              </select>
-            </div>
-          </div>
-          <div id="feedback-list" class="feedback-list"></div>
+          <h3>Download</h3>
+          <p class="build-state"><span class="dot" aria-hidden="true"></span>No public build yet. The game can be played at the exhibition.</p>
+          <dl class="spec">
+            <div><dt>Platform</dt><dd>PC</dd></div>
+            <div><dt>System requirements</dt><dd>To be confirmed after build testing</dd></div>
+          </dl>
+          <!-- When a public build exists, replace the line above with:
+               <a class="btn solid" href="BUILD_URL" download>Download for PC</a> -->
         </div>
-
         <div class="panel">
-          <h3>Leave Feedback</h3>
-          <p style="margin-bottom:16px">No account required—or sign in above to manage your own notes.</p>
-          <div id="feedback-status" class="status-msg" hidden style="margin-bottom:14px"></div>
-          <form id="feedback-form" class="form-grid">
-            <div class="field">
-              <label for="fb-name">Your name</label>
-              <input id="fb-name" type="text" required maxlength="60" placeholder="Playtester name">
-            </div>
-            <div class="field">
-              <label for="fb-level">Stage</label>
-              <select id="fb-level"></select>
-            </div>
-            <div class="row-2">
-              <div class="field">
-                <label for="fb-category">Category</label>
-                <select id="fb-category">
-                  <option value="review">Review</option>
-                  <option value="bug">Bug report</option>
-                  <option value="suggestion">Suggestion</option>
-                </select>
-              </div>
-              <div class="field">
-                <label for="fb-rating">Rating</label>
-                <select id="fb-rating">
-                  <option value="5">5 / 5 Stars</option>
-                  <option value="4">4 / 5 Stars</option>
-                  <option value="3">3 / 5 Stars</option>
-                  <option value="2">2 / 5 Stars</option>
-                  <option value="1">1 / 5 Stars</option>
-                </select>
-              </div>
-            </div>
-            <div class="field">
-              <label for="fb-comment">Feedback</label>
-              <textarea id="fb-comment" required minlength="3" maxlength="600" placeholder="What worked well, or what felt tricky?"></textarea>
-            </div>
-            <button type="submit" class="btn solid">Post Feedback</button>
-          </form>
+          <h3>Controls</h3>
+          <dl class="keys">
+            <div><dt>Move</dt><dd class="tbc">Key to be added</dd></div>
+            <div><dt>Look</dt><dd class="tbc">Key to be added</dd></div>
+            <div><dt>Jump</dt><dd class="tbc">Key to be added</dd></div>
+            <div><dt>Interact</dt><dd class="tbc">Key to be added</dd></div>
+            <div><dt>Shrink</dt><dd class="tbc">Key to be added</dd></div>
+          </dl>
+          <p class="small-note">In-game prompts appear only when something is in reach.</p>
         </div>
       </div>
     </div>
@@ -320,19 +369,42 @@
         <p>Three people, each owning a part of the game.</p>
       </div>
       <div class="team">
-        <article class="card member rv"><figure class="portrait"><img src="assets/team-tehyanghan.webp" alt="Portrait of Teh Yang Han" width="640" height="800" loading="lazy" decoding="async"></figure><div class="info"><h3>Teh Yang Han</h3><div class="role">Game Developer</div><ul><li>Game mechanics</li><li>Unity scripting</li><li>Game implementation</li></ul></div></article>
-        <article class="card member rv"><figure class="portrait"><img src="assets/team-loitanming.webp" alt="Portrait of Loi Tan Ming" width="640" height="800" loading="lazy" decoding="async"></figure><div class="info"><h3>Loi Tan Ming</h3><div class="role">Game Designer</div><ul><li>Level design</li><li>VFX design</li></ul></div></article>
-        <article class="card member rv"><figure class="portrait"><img src="assets/team-chiahhui.webp" alt="Portrait of Chiah Hui" width="640" height="800" loading="lazy" decoding="async"></figure><div class="info"><h3>Chiah Hui</h3><div class="role">Game Designer</div><ul><li>SFX design</li><li>UI/UX design</li></ul></div></article>
+        <article class="card member rv"><figure class="portrait"><img src="assets/team-tehyanghan.webp" alt="Portrait of Teh Yang Han" width="640" height="800" loading="lazy" decoding="async"></figure><div class="info"><h3>Teh Yang Han</h3><div class="role">Game Developer</div><ul><li>Game mechanics</li><li>Unity scripting</li><li>Game implementation</li><li>Website development</li></ul></div></article>
+        <article class="card member rv"><figure class="portrait"><img src="assets/team-loitanming.webp" alt="Portrait of Loi Tan Ming" width="640" height="800" loading="lazy" decoding="async"></figure><div class="info"><h3>Loi Tan Ming</h3><div class="role">Game Designer</div><ul><li>Level design</li><li>3D modelling</li><li>Animation</li><li>Visual effects (VFX)</li></ul></div></article>
+        <article class="card member rv"><figure class="portrait"><img src="assets/team-chiahhui.webp" alt="Portrait of Chiah Hui" width="640" height="800" loading="lazy" decoding="async"></figure><div class="info"><h3>Chiah Hui</h3><div class="role">Game Designer</div><ul><li>Sound effects (SFX)</li><li>UI/UX design</li></ul></div></article>
       </div>
     </div>
   </section>
+  <section id="workflow-cta">
+    <div class="wrap">
+      <div class="cta-band rv">
+        <img class="cta-bg" src="assets/level-1-prison-spire.webp" alt="" width="1000" height="443" loading="lazy" decoding="async">
+        <div class="cta-in">
+          <span class="kicker">Behind the game</span>
+          <h2>How Synapse was built</h2>
+          <p>Nine chapters, from the first plan to the exhibition. See the tools, the people and the evidence behind each stage of development.</p>
+          <a class="btn solid" href="workflow.html">Explore our workflow <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer>
-  <div class="wrap">
-    <h3 style="font-size:36px">Synapse</h3>
-    <p>Made by Teh Yang Han, Loi Tan Ming and Chiah Hui.</p>
-    <a class="btn ghost" href="#top">Back to top</a>
+  <div class="wrap foot">
+    <div class="foot-brand">
+      <img src="assets/logo.webp" alt="Synapse" width="1500" height="500" loading="lazy">
+      <p>A first-person 3D puzzle adventure in a medieval dungeon. Shrink, climb, and think your way out.</p>
+    </div>
+    <div class="foot-nav" role="navigation" aria-label="Footer">
+      <a href="#about">About</a><a href="#mechanic">Mechanic</a><a href="#levels">Levels</a><a href="#gallery">Gallery</a><a href="#play">Play</a><a href="feedback.html">Leave feedback</a><a href="#team">Team</a><a href="workflow.html">Workflow</a>
+    </div>
+    <div class="foot-credit">
+      <p>Made by Teh Yang Han, Loi Tan Ming and Chiah Hui.</p>
+      <!-- University and studio logos go here once supplied: <img src="assets/university-logo.webp" alt="University name"> -->
+      <p class="small-note">&copy; 2026 the Synapse team. All rights reserved.</p>
+    </div>
   </div>
 </footer>
 
