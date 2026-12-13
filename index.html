@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>SYNAPSE · Interactive gameplay preview</title>
+<meta name="description" content="Shrink, slip through a hidden passage and grow to move the boulder in this guided SYNAPSE dungeon escape.">
+<link rel="icon" type="image/webp" href="./brand-icon.webp">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=Alegreya:wght@400;500;700&display=swap">
+  <script type="module" crossorigin src="./assets/index-CGIhDPCb.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-xPLkL2A-.css">
+</head>
+<body>
+<nav aria-label="Preview"><div><img src="./brand-icon.webp" alt=""><h1>SYNAPSE</h1><span>Gameplay preview</span><a href="https://yanghangabriel.github.io/synapse-website/">Official website <b aria-hidden="true">↗</b></a></div></nav>
+<main>
+<section id="mechanic" aria-labelledby="mechanic-heading">
+    <div class="trial" data-state="loading">
+      <header class="trial-intro">
+        <span class="trial-label">Core mechanic</span>
+        <h2 id="mechanic-heading">One ability.<br> A new way through.</h2>
+        <p>Change your size, discover hidden paths and manipulate the dungeon around you.</p>
+      </header>
+      <div class="trial-view">
+        <canvas aria-hidden="true"></canvas>
+        <img class="trial-still" hidden alt="">
+        <p class="trial-message">Loading the dungeon…</p>
+        <div class="trial-hand" hidden></div>
+        <div class="trial-veil"></div>
+        <span class="trial-tag">Interactive preview</span>
+        <div class="trial-tools">
+          <button type="button" class="trial-sound" aria-label="Sound" aria-pressed="false" title="Turn sound on">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9h4l5-5v16l-5-5H3z"/><path class="muted" d="m16 10 5 5m0-5-5 5"/><path class="playing" d="M16 8q4 4 0 8m3-11q7 7 0 14"/></svg>
+          </button>
+          <button class="trial-reset" type="button" aria-label="Reset preview" title="Reset preview" disabled>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 10A8.5 8.5 0 1 1 5 17M3.5 4v6h6"/></svg>
+          </button>
+        </div>
+        <div class="trial-end" hidden>
+          <span class="trial-star" aria-hidden="true">✦</span>
+          <h3>Dungeon escaped</h3>
+          <p>You mastered both forms, uncovered a hidden passage and opened the way to freedom.</p>
+          <ul>
+            <li>Mastered size transformation</li>
+            <li>Overcame the boulder obstacle</li>
+          </ul>
+        </div>
+      </div>
+      <div class="trial-actions">
+        <button class="trial-next" type="button" aria-disabled="true" aria-describedby="trial-status">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 1 29 16 16 31 3 16Z" fill="#29172e" stroke="#fff1be"/><path d="M16 4 26 16 16 28 6 16Z" fill="#643697"/><path d="m16 4 4 12h-9z" fill="#d5b5ff"/><path d="m16 28 4-12h-9z" fill="#8e63c6"/><path d="m16 4-5 12H6Z" fill="#ac80d9"/></svg>
+          <span>Loading…</span>
+        </button>
+        <button class="trial-restore" type="button" hidden>Restore size</button>
+        <a href="https://yanghangabriel.github.io/synapse-website/#levels" hidden>Explore the game</a>
+      </div>
+      <div id="trial-status" role="status" aria-atomic="true"></div>
+      <ol class="trial-steps" aria-label="Preview progress">
+        <li aria-current="step">Transform</li><li>Discover</li><li>Overcome</li><li>Escape</li>
+      </ol>
+    </div>
+    
+</section>
+</main>
+</body>
+</html>
